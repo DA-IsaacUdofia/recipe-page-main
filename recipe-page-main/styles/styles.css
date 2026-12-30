@@ -149,7 +149,7 @@ td {
 @media (min-width: 768px){
     body{
         background-color: var(--Stone-100);
-        padding: 120px 24px;
+        padding: 60px 24px;
     }
     .recipe-card {
         max-width: 46rem;
