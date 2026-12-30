@@ -1,0 +1,176 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Young Serif";
+    src: url("../assets/fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Outfit";
+    src: url("../assets/fonts/outfit/Outfit-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+    --Brown-800: hsl(14, 45%, 36%);
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%);
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+    color: var(--Stone-600);
+    display: grid;
+    text-align: left;
+    place-items: center;
+    font-size: 16px;
+    min-height: 100svh;
+}
+
+h1,
+h2 {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+}
+
+h1 {
+    color: var(--Stone-900);
+    margin-bottom: 24px ;
+}
+h2 {
+    color: var(--Brown-800);
+    padding-bottom: 12px;
+}
+h3 {
+    color: var(--Rose-800);
+    font-family: inherit;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+p {
+    padding-bottom: 8px;
+}
+.recipe-card img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.recipe-card {
+    width: 100%;
+}
+.recipe-content {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--White);
+    padding: 24px 32px;
+    gap: 24px;
+}
+
+.prep-time {
+    background-color: var(--Rose-50);
+    padding: 20px;
+    border-radius: 12px;
+    
+}
+
+.prep-time li::marker {
+    color: var(--Rose-800);
+}
+
+.ingredients, .instructions {
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--Stone-150);
+}
+
+
+ul, ol {
+    padding-left: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+li {
+    padding-left: 16px;
+    line-height: 1.5;
+}
+
+ul li::marker {
+    color: var(--Brown-800);
+}
+
+ol li::marker {
+    color: var(--Brown-800);
+    font-weight: 700;
+}
+
+table {
+    width: 100%; 
+    border-collapse: collapse;  
+}
+
+tr:not(:last-child){
+    border-bottom: 1px solid var(--Stone-150);
+}
+
+th {
+    color: inherit;
+    font-weight: 400;
+    padding-left: 32px;
+    padding-block: 12px;
+    width: 50%;
+}
+
+td {
+    color: var(--Brown-800);
+    font-weight: 700;
+    padding-block: 12px;
+    width: 50%;
+}
+
+@media (min-width: 768px){
+    body{
+        background-color: var(--Stone-100);
+        padding: 120px 24px;
+    }
+    .recipe-card {
+        max-width: 46rem;
+        padding: 40px;
+        border-radius: 24px;
+        background-color: var(--White);
+    }
+    .recipe-content {
+        padding: 32px 0 0px 0;
+    }
+    .recipe-card img {
+        border-radius: 12px;
+        background-color: var(--White);
+    }
+
+}
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
